@@ -32,10 +32,10 @@
 			// regirtration code
 
 
-			#endregion 
+			#endregion
 
 
-
+			Console.WriteLine("hello");
 
 		}
 	}
