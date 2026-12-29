@@ -8,7 +8,7 @@
 		static void Main(string[] args)
 		{
 
-
+			 
 			#region list
 
 			//int[] nums = [20, 30, 60];
